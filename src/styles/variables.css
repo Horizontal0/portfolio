@@ -1,0 +1,42 @@
+:root {
+  --paper-bg: #f8f8f6;
+  --paper-margin-line: rgba(196, 69, 77, 0.78);
+  --paper-rule-line: rgba(91, 146, 196, 0.62);
+  --paper-rule-dot: rgba(74, 128, 178, 0.75);
+  --paper-margin-left: 84px;
+  --paper-top-offset: 88px;
+  --paper-line-height: 32px;
+  --text-primary: #1f242b;
+  --font-title: 'Scribble Markers', cursive, sans-serif;
+  --font-dexte: 'Dexte Denim Handwriting', cursive, sans-serif;
+  --font-typewriter: 'JMH Typewriter Mono', monospace;
+  --sticky-yellow: #fef08a;
+  --sticky-pink: #fbcfe8;
+  --sticky-blue: #bae6fd;
+  --sticky-green: #bbf7d0;
+  --ink-default: #1f242b;
+  --ink-red: #b91c1c;
+  --ink-blue: #1d4ed8;
+  --ink-green: #15803d;
+  --ink-purple: #6d28d9;
+  --hl-yellow: rgba(254, 240, 138, 0.85);
+  --hl-pink: rgba(249, 168, 212, 0.65);
+  --hl-blue: rgba(147, 197, 253, 0.65);
+  --hl-green: rgba(134, 239, 172, 0.68);
+  --hl-orange: rgba(253, 186, 116, 0.72);
+  --hl-stabilo-yellow: rgba(251, 255, 21, 0.72);
+  --hl-stabilo-pink: rgba(247, 11, 121, 0.55);
+  --hl-stabilo-green: rgba(125, 255, 77, 0.6);
+  --hl-stabilo-orange: rgba(255, 153, 51, 0.62);
+  --hl-stabilo-blue: rgba(77, 210, 255, 0.58);
+  --hl-stabilo-lavender: rgba(192, 132, 252, 0.55);
+  --hl-stabilo-turquoise: rgba(46, 242, 210, 0.58);
+  --hl-stabilo-red: rgba(255, 92, 92, 0.55);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --paper-margin-left: 44px;
+    --paper-top-offset: 64px;
+  }
+}
