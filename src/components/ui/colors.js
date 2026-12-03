@@ -1,8 +1,8 @@
 export const NOTE_COLORS = {
-  yellow: 'var(--sticky-yellow)',
-  pink: 'var(--sticky-pink)',
-  blue: 'var(--sticky-blue)',
-  green: 'var(--sticky-green)',
+	yellow: '#fef08a',
+	pink: '#fbcfe8',
+	blue: '#bae6fd',
+	green: '#bbf7d0',
 };
 
 export const TEXT_COLORS = {

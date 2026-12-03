@@ -14,6 +14,7 @@ export function StickyNote({
   const style = {
     '--note-bg': resolveColor(noteColor, NOTE_COLORS),
     '--note-text': resolveColor(textColor, TEXT_COLORS),
+		backgroundColor: resolveColor(noteColor, NOTE_COLORS) ?? NOTE_COLORS.yellow,
     transform: `rotate(${rotate}deg)`,
   };
 

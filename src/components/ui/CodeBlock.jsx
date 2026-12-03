@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 const TOKEN_REGEX =
-  /(\/\/[^\n]*|\/\*[\s\S]*?\*\/)|(`(?:\\.|[^`])*`|"(?:\\.|[^"])*"|'(?:\\.|[^'])*')|\b(function|const|let|var|return|import|export|default|from|if|else|for|while|switch|case|break|new|class|extends|async|await|try|catch|throw|true|false|null|undefined)\b|\b(\d+(?:\.\d+)?)\b|\b([A-Za-z_$][\w$]*)(?=\s*\()|([{}()[\].,;:=+\-*/<>!?&|]+)/g;
+  /(\/\/[^\n]*|\/\*[\s\S]*?\*\/|#[^\n]*)|(`(?:\\.|[^`])*`|"(?:\\.|[^"])*"|'(?:\\.|[^'])*')|\b(function|const|let|var|return|import|export|default|from|if|else|for|while|switch|case|break|new|class|extends|async|await|try|catch|throw|def|in|as|and|or|not|is|pass|self|None|True|False|func|void|do|done|echo|true|false|null|undefined)\b|\b(\d+(?:\.\d+)?)\b|\b([A-Za-z_$][\w$]*)(?=\s*\()|([{}()[\].,;:=+\-*/<>!?&|]+)/g;
 
 function tokenizeLine(line) {
   const tokens = [];
@@ -42,6 +42,7 @@ export function CodeBlock({
   language = 'js',
   showLineNumbers = true,
   className = '',
+  animate = false,
 }) {
   const [copied, setCopied] = useState(false);
   const lines = code.replace(/\n$/, '').split('\n');
@@ -57,7 +58,7 @@ export function CodeBlock({
   }
 
   return (
-    <div className={`code-block ${className}`.trim()}>
+    <div className={`code-block ${className} ${animate ? 'is-animating' : ''}`.trim()}>
       <svg
         className="code-block-sketch"
         viewBox="0 0 100 100"
@@ -91,7 +92,11 @@ export function CodeBlock({
       <pre className="code-preview code-typewriter">
         <code>
           {lines.map((line, i) => (
-            <span key={i} className="code-line">
+            <span
+              key={i}
+              className="code-line"
+              style={animate ? { '--line-index': i } : undefined}
+            >
               {showLineNumbers && (
                 <span className="code-line-num">{i + 1}</span>
               )}
